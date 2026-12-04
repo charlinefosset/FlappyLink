@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7267073072479021122}
+  - component: {fileID: -375354857129027282}
   m_Layer: 0
   m_Name: Pillars
   m_TagString: Untagged
@@ -34,6 +35,19 @@ Transform:
   - {fileID: 2502404945312835078}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &-375354857129027282
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2744458840349671594}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b1971aa1c914584f9e32f17514d60f5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PillarMoveScript
+  moveSpeed: 2
 --- !u!1 &4628737053226244782
 GameObject:
   m_ObjectHideFlags: 0
@@ -114,7 +128,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 10
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6778979225365191978, guid: e073757ea55a140e4b152c626bacfb63, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -182,7 +196,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6258077861964926045}
   - component: {fileID: 7279130052667627240}
-  - component: {fileID: 1101215625948663190}
+  - component: {fileID: 2763553925618285796}
   m_Layer: 0
   m_Name: Middle
   m_TagString: Untagged
@@ -251,7 +265,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 2.732756}
   m_EdgeRadius: 0
---- !u!114 &1101215625948663190
+--- !u!114 &2763553925618285796
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -260,9 +274,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 7414276281052195186}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ad402f309b5a74d85af911f84814787a, type: 3}
+  m_Script: {fileID: 11500000, guid: e622aec7bb65032409a06122eb1d34d4, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TriggerScoreScript
+  m_EditorClassIdentifier: Assembly-CSharp::ScoreTrigger
 --- !u!1 &7583593795648561379
 GameObject:
   m_ObjectHideFlags: 0
@@ -343,7 +357,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 10
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7164249853922215822, guid: 4ba81088d46704b7385817a261df43a9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
